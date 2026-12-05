@@ -1,0 +1,6 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600' width='600' height='600'><defs>
+<filter id='c' x='0' y='0' width='100%' height='100%' color-interpolation-filters='sRGB'>
+<feTurbulence type='fractalNoise' baseFrequency='.012 .018' numOctaves='3' seed='6' result='t'/>
+<feColorMatrix in='t' type='matrix' values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  1 0 0 0 0' result='w'/>
+<feComponentTransfer in='w'><feFuncA type='table' tableValues='0 0 0 0 0 .9 0 0 0 0 0'/></feComponentTransfer>
+</filter></defs><rect width='600' height='600' filter='url(#c)' opacity='.3'/></svg>
