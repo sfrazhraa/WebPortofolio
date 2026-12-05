@@ -18,6 +18,7 @@ portfolio-website/
 │   ├── data.js                SEMUA konten: profil, skills, kontak, proyek
 │   └── script.js              Logika: tema, kartu proyek, modal, form, animasi
 └── assets/img/
+    ├── decor/
     ├── profile/               Taruh foto profil di sini
     └── projects/
         ├── dreamscape/        12 screenshot + dreamscape-cover.jpg
